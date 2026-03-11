@@ -176,13 +176,13 @@ The automated SVG validation workflow will also check most of these when you ope
 
 | Tool | Use |
 |---|---|
-| [[Inkscape](https://inkscape.org/)](https://inkscape.org) | Free, open source vector editor. Great for tracing and cleaning SVGs |
-| [[Vectorizer.ai](https://vectorizer.ai/)](https://vectorizer.ai) | Converts raster images to SVG automatically |
-| [[SVGOMG](https://jakearchibald.github.io/svgomg/)](https://jakearchibald.github.io/svgomg/) | Browser-based SVG cleaner and optimizer |
-| [[SVG Viewer](https://www.svgviewer.dev/)](https://www.svgviewer.dev) | Quickly preview and inspect SVG code in the browser |
+| [Inkscape](https://inkscape.org/) | Free, open source vector editor. Great for tracing and cleaning SVGs |
+| [Vectorizer.ai](https://vectorizer.ai/) | Converts raster images to SVG automatically |
+| [SVGOMG](https://jakearchibald.github.io/svgomg/) | Browser-based SVG cleaner and optimizer |
+| [SVG Viewer](https://www.svgviewer.dev/) | Quickly preview and inspect SVG code in the browser |
 
 ---
 
 ## Questions?
 
-If you're unsure whether your SVG meets the standards, paste it into a [[Discussion](https://claude.ai/discussions)](../discussions) or open a draft PR and ask for feedback. We'd rather help you get it right than have you stuck.
+If you're unsure whether your SVG meets the standards, paste it into a [Discussion](https://github.com/ProfessorBlackman/ghicons/discussions) or open a draft PR and ask for feedback. We'd rather help you get it right than have you stuck.
