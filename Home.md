@@ -1,5 +1,3 @@
-# GHIcons Wiki
-
 Welcome to the GHIcons wiki, the knowledge base for contributors, maintainers, and anyone who wants to understand how the project works.
 
 GHIcons is an open-source collection of Ghanaian cultural symbols, Adinkra, national emblems and more, built so developers can use Ghanaian visual language anywhere they build.
