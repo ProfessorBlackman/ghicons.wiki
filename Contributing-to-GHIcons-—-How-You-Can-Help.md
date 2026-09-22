@@ -1,6 +1,4 @@
-# Contributing to GHIcons — How You Can Help
-
-GHIcons is a community-driven project. Its goal is to bring Ghanaian cultural symbols — Adinkra, national emblems, and more — into software everywhere, whatever framework developers happen to use. The collection grows through contributions from people like you.
+GHIcons is a community-driven project. Its goal is to gather Ghanaian symbols — Adinkra and other tribal symbols, the currency, national and state emblems, the marks of Ghanaian movements and organisations — in one place, standardised, and available whatever framework developers happen to use. The collection grows through contributions from people like you.
 
 You don't need to be an expert developer to contribute. There are meaningful roles for designers, researchers, cultural enthusiasts, and coders of all experience levels.
 
@@ -35,6 +33,7 @@ Cultural accuracy is one of the most important aspects of this project. Symbols 
 - Identifying symbols that should be in the library but aren't yet
 - Providing accurate names, meanings, and reference images for symbols
 - Reviewing submitted icons for cultural accuracy and flagging misrepresentations
+- Reviewing the meanings already recorded for the 106 icons in the collection — they are sourced, but no first-hand reader has checked them
 - Opening Icon Request issues with well-sourced information
 
 **Skills helpful:** Knowledge of Ghanaian culture, history, or art. Ability to find and cite reliable sources (academic, institutional, or community-verified).
@@ -116,19 +115,22 @@ A library is only useful if people know about it. Spreading the word in develope
 
 ## 🗃️ Metadata & Registry Contributors
 
-**What's needed:** Structured information about the icons already in the collection.
+**What's needed:** People who know these symbols, to check what the collection already says about them.
 
-Every GHIcon carries a registry entry — its name, slug, category, and where researched, its meaning, keywords and alternate names. The derived fields generate automatically; the meaningful ones need people. This metadata is what will power icon search, symbol descriptions on the website, and the icon picker tools built on top of GHIcons.
+Every GHIcon carries a registry entry. Its name, slug, category and file are derived automatically; its meaning, context, keywords, alternate names and sources are written by people. As of `0.2.0` all 106 icons have that second half, and it powers the search, the symbol descriptions on the website and anything else built on the registry.
+
+**The gap is no longer blank entries — it is review.** The meanings were compiled from Willis's *Adinkra Dictionary*, Arthur's *Cloth as Metaphor*, Rattray, and institutional sources for the national symbols. Every one cites where it came from, because validation refuses a meaning that does not. But nobody who knows these symbols first-hand has read them yet, and they are not equally well sourced: about a dozen rest on a single reference site.
 
 **What you'll be doing:**
-- Writing accurate, well-sourced meanings for symbols in the collection
-- Adding search keywords so people can find a symbol without knowing its Akan name
-- Recording alternate and vernacular names
-- Flagging entries where sources disagree, rather than picking one silently
+- Reading entries for symbols you know, and correcting what is wrong or thin
+- Replacing a weak citation with a published or institutional one
+- Adding the reading an entry misses, or noting where sources genuinely disagree rather than letting one version stand as settled
+- Adding search keywords and vernacular names, so people can find a symbol without knowing its Akan name
+- Writing the entry for a newly contributed icon
 
-**Skills helpful:** Careful research and clear writing. No coding required — entries are plain structured text.
+**Skills helpful:** Knowledge of the symbols, careful research, clear writing. No coding required — one icon's research is one file of plain structured text at `metadata/<category>/<Name>.json`, and you can equally put it in an issue for a maintainer to record.
 
-**How to get started:** Pick a symbol you know well, check the [Cultural Guidelines](Cultural-Guidelines), and open a PR or a Discussion with what you find.
+**How to get started:** Open the [icon browser](https://ghicons.methuselah.site/icons), find a symbol you know, and read what its page says. If it is wrong, say so. Standards for sources are in the [Cultural Guidelines](Cultural-Guidelines); the field rules are in the [icon specification](../blob/dev/docs/ICON-SPEC.md#authoring-metadata).
 
 ---
 
@@ -155,9 +157,10 @@ GHIcons is architected so that adding a framework means writing one generator ag
 |---|---|---|
 | Icon Designer | SVG / vector tools | [CONTRIBUTING.md](../blob/dev/docs/CONTRIBUTING.md) |
 | Cultural Researcher | Knowledge of Ghanaian symbols | [Icon Ideas](../discussions/categories/icon-ideas) |
+| Twi Reader | Fluency — the proverbs are quoted as sources spelled them | [Cultural Guidelines](Cultural-Guidelines) |
 | Quality Reviewer | Eye for detail | [Open PRs](../pulls) |
 | SVG Conversion Volunteer | Inkscape or similar | [`needs-conversion` issues](../issues?q=label%3Aneeds-conversion) |
-| Metadata Contributor | Research and clear writing | [Cultural Guidelines](Cultural-Guidelines) |
+| Metadata Reviewer | Knowledge of the symbols, careful sourcing | [Cultural Guidelines](Cultural-Guidelines) |
 | Developer | TypeScript, Node | [`good first issue`](../issues?q=label%3A%22good+first+issue%22) |
 | Framework Integrator | Vue, Svelte, Flutter, Web Components | [Architecture](../blob/dev/docs/ARCHITECTURE.md) |
 | Community Advocate | Enthusiasm | [Show & Tell](../discussions/categories/show-and-tell) |
