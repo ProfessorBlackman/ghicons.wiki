@@ -142,6 +142,6 @@ If you are unsure whether a symbol is appropriate to include, raise it in [💬 
 
 Cultural accuracy is a community effort. If you have questions about a symbol, its meaning, or how to represent it correctly, bring it to [Discussions](../discussions). The community includes Ghanaian developers, researchers, and cultural enthusiasts who are glad to help.
 
-You do not need to draw anything to contribute here. Researching and correcting the meanings of symbols already in the collection is one of the most valuable contributions available — see [Who We Need](Who-We-Need).
+You do not need to draw anything to contribute here. Researching and correcting the meanings of symbols already in the collection is one of the most valuable contributions available — see [Contributing to GHIcons — How You Can Help](https://github.com/ProfessorBlackman/ghicons/wiki/Contributing-to-GHIcons-%E2%80%94-How-You-Can-Help).
 
 See also: [SVG Style Guide](SVG-Style-Guide) · [Icon Specification](../blob/dev/docs/ICON-SPEC.md) · [Contributing](../blob/dev/docs/CONTRIBUTING.md)
