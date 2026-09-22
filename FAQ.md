@@ -19,7 +19,7 @@ npm install ghicons
 
 > ⚠️ **`ghicons` changed meaning at `0.1.0`.** It used to be the React package; it is
 > now the framework-agnostic core. Upgrading from `0.0.x`? See the
-> [migration guide](../blob/dev/docs/MIGRATION.md).
+> [migration guide](../blob/dev/docs/MIGRATION_v1.md).
 
 ---
 
@@ -68,7 +68,10 @@ npm install ghicons
 
 ```js
 import registry from 'ghicons/registry.json';
-// [{ name, slug, category, viewBox, file, meaning?, keywords? }, ...]
+// { version, count, categories, icons: [
+//   { name, slug, category, viewBox, file,
+//     meaning?, note?, keywords?, aliases?, references? }
+// ] }
 ```
 
 Use the SVGs directly, inline them, feed the registry into your own generator, or build
@@ -81,10 +84,48 @@ Dedicated Vue, Svelte, Web Components and Flutter adapters are on the [Roadmap](
 **What is `registry.json` for?**
 
 It describes the whole collection — every icon's name, slug, category, viewBox and file
-path, plus meanings and keywords where they have been researched.
+path, plus what is known about the symbol: its `meaning`, the longer context in `note`,
+search `keywords`, the `aliases` it also goes by, and the `references` the meaning came
+from.
 
 It is what lets one index serve icon search, pickers, documentation, downloads and code
 generators, instead of each tool re-deriving the collection for itself.
+
+The first five fields are derived from the collection and always present. The rest are
+researched, so treat them as optional in code even though every icon currently has a
+meaning — a symbol added tomorrow arrives with its artwork before its research.
+
+```js
+const label = icon.meaning ?? icon.name;
+```
+
+---
+
+**Where do the meanings come from, and how do I correct one?**
+
+Each meaning is recorded with the sources it rests on, and `references` is not optional
+where a `meaning` is: validation refuses a claim with nothing behind it. Most rest on
+Willis's *Adinkra Dictionary* or Arthur's *Cloth as Metaphor*; the flag, the black star
+and the cedi rest on the Permanent Mission of Ghana to the UN and the Bank of Ghana.
+
+They are sourced but **not yet reviewed** by people who know these symbols first-hand,
+and they are not equally well sourced — a few rest on a single reference site. If an
+entry is wrong, thin or missing its nuance, correcting it is the most valuable
+contribution available and needs no code: the research for one icon is one file at
+`metadata/<category>/<Name>.json`. See the
+[Cultural Guidelines](Cultural-Guidelines), or open an issue with the correction and a
+maintainer will record it.
+
+---
+
+**What happened to `registry.generated`?**
+
+It became `registry.count` in `0.2.0`. The field always held the number of icons, under
+a name that reads as a timestamp — a real timestamp would break the guarantee that
+regenerating the collection produces byte-identical output, so the value stayed and the
+name was corrected. `registry.icons.length` was always equivalent and still is.
+
+See [MIGRATION_v2.md](../blob/dev/docs/MIGRATION_v2.md).
 
 ---
 
@@ -122,9 +163,9 @@ Or use the `color` prop directly:
 **Why is my icon not showing up after installing?**
 
 A few things to check:
-- Make sure you are importing from `'@ghicons/react'` — importing components from `'ghicons'` stopped working at `0.1.0`, see the [migration guide](../blob/dev/docs/MIGRATION.md)
+- Make sure you are importing from `'@ghicons/react'` — importing components from `'ghicons'` stopped working at `0.1.0`, see the [migration guide](../blob/dev/docs/MIGRATION_v1.md)
 - Check that the icon name is spelled correctly and is PascalCase — e.g. `GyeNyame`, not `gyeNyame` or `gye-nyame`
-- Browse the [icon preview](https://ghicons.methuselah.site) to confirm the icon exists in the library
+- Browse the [icon gallery](https://ghicons.methuselah.site/icons) to confirm the icon exists in the library
 - If the icon exists but the import fails, it may not be exported from the main entry point — [open a bug report](../issues/new?template=bug_report.md)
 
 ---
@@ -134,6 +175,8 @@ A few things to check:
 **I want to contribute but I'm not a developer. Can I still help?**
 
 Yes — there are several non-code roles. See [Who We Need](Who-We-Need) for a full breakdown. Cultural researchers, SVG designers, quality reviewers, and community advocates are all valuable contributors.
+
+The most useful one right now is reviewing what the collection already says. Every icon carries a meaning and its sources, none of it has been checked by people who know these symbols first-hand, and a correction with a better source is worth more than a new icon.
 
 ---
 
@@ -181,6 +224,8 @@ See [Cultural Guidelines](Cultural-Guidelines) for more detail.
 **I found a symbol that's named or represented incorrectly. What should I do?**
 
 Please [open an issue](../issues/new) with the title format `[Cultural Accuracy] IconName`, describe the problem, and provide a reliable source for the correct representation. This is one of the most important contributions you can make to the project.
+
+That covers the artwork, the name and the recorded meaning alike — a meaning that is wrong, thin, or missing a reading that matters is as much a defect as a badly drawn symbol, and it travels further, because it ships in the registry to every project that installs GHIcons. If you would rather send the fix directly, it is one file: `metadata/<category>/<Name>.json`, with the source you took it from.
 
 ---
 
