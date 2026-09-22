@@ -1,6 +1,6 @@
 Welcome to the GHIcons wiki, the knowledge base for contributors, maintainers, and anyone who wants to understand how the project works.
 
-GHIcons is an open-source collection of Ghanaian cultural symbols, Adinkra, national emblems and more, built so developers can use Ghanaian visual language anywhere they build.
+GHIcons gathers Ghanaian symbols in one place and standardises them — Adinkra and other tribal symbols, the currency, national and state emblems, and in time the marks of Ghanaian organisations and brands — so developers can use Ghanaian visual language anywhere they build, without hunting for it first.
 
 ---
 
@@ -11,6 +11,8 @@ GHIcons is an open-source collection of Ghanaian cultural symbols, Adinkra, nati
 The SVG files are the canonical source of truth. The framework-agnostic `ghicons` package, the `@ghicons/react` adapter, and every future integration are generated from them.
 
 That is why contributing an icon means contributing an **SVG**, never framework code.
+
+And because many of these are cultural symbols, the collection carries what they mean as well as how they look: every icon ships a documented meaning, search keywords and the sources that meaning rests on. Researching one is as much a contribution as drawing one — see [Who We Need](Who-We-Need).
 
 ---
 
@@ -37,7 +39,7 @@ The technical documentation lives with the code so it stays in step with it.
 | [Development Guide](../blob/dev/docs/DEVELOPMENT.md) | Setup, commands, generation, building, troubleshooting |
 | [Contributing](../blob/dev/docs/CONTRIBUTING.md) | The contribution process |
 | [Usage Documentation](../blob/dev/docs/DOCUMENTATION.md) | Using GHIcons in a project |
-| [Migration Guide](../blob/dev/docs/MIGRATION.md) | Upgrading from `ghicons` 0.0.x |
+| [Migration Guides](../blob/dev/docs/MIGRATION.md) | Upgrading between releases — one guide per breaking change |
 
 ---
 
@@ -45,12 +47,12 @@ The technical documentation lives with the code so it stays in step with it.
 
 | Package | What it is |
 |---|---|
-| `ghicons` | The framework-agnostic core, optimised SVGs and a machine-readable registry. No dependencies. |
+| `ghicons` | The framework-agnostic core, optimised SVGs and a machine-readable registry — names, categories, meanings, keywords and sources. No dependencies. |
 | `@ghicons/react` | React components with TypeScript types. |
 
 Vue, Svelte, Web Components and Flutter adapters are planned. See the [Roadmap](Roadmap).
 
-> ⚠️ **`ghicons` changed meaning at `0.1.0`.** It was the React package; it is now the core. React moved to `@ghicons/react`. See the [migration guide](../blob/dev/docs/MIGRATION.md).
+> ⚠️ **`ghicons` changed meaning at `0.1.0`.** It was the React package; it is now the core. React moved to `@ghicons/react`. See the [migration guide](../blob/dev/docs/MIGRATION_v1.md).
 
 ---
 
@@ -67,13 +69,13 @@ Vue, Svelte, Web Components and Flutter adapters are planned. See the [Roadmap](
 | Contribute cultural research | [Cultural Guidelines](Cultural-Guidelines) |
 | Browse open tasks | [Issues](../issues) · [Good first issues](../issues?q=label%3A%22good+first+issue%22) |
 | Chat with the community | [Discussions](../discussions) |
-| Browse the icons | [ghicons.methuselah.site](https://ghicons.methuselah.site) |
+| Browse the icons | [ghicons.methuselah.site/icons](https://ghicons.methuselah.site/icons) |
 
 ---
 
 ## 🌍 About the Project
 
-Ghana has a rich visual heritage, hundreds of Adinkra symbols, national emblems and cultural motifs that carry deep meaning. Most icon libraries ignore this entirely.
+Ghana has a rich visual language — hundreds of Adinkra symbols, national emblems, the Cedi, the marks of its institutions. Almost none of it is available to developers in one place, in a consistent form.
 
 GHIcons exists to change that. Every symbol added is one more piece of Ghanaian culture that developers can reference, use and share, whether they are building for a Ghanaian audience or simply want their work to reflect a broader world.
 
