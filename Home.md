@@ -12,7 +12,7 @@ The SVG files are the canonical source of truth. The framework-agnostic `ghicons
 
 That is why contributing an icon means contributing an **SVG**, never framework code.
 
-And because many of these are cultural symbols, the collection carries what they mean as well as how they look: every icon ships a documented meaning, search keywords and the sources that meaning rests on. Researching one is as much a contribution as drawing one — see [Who We Need](Who-We-Need).
+And because many of these are cultural symbols, the collection carries what they mean as well as how they look: every icon ships a documented meaning, search keywords and the sources that meaning rests on. Researching one is as much a contribution as drawing one — see [Contributing to GHIcons — How You Can Help](https://github.com/ProfessorBlackman/ghicons/wiki/Contributing-to-GHIcons-%E2%80%94-How-You-Can-Help).
 
 ---
 
@@ -21,7 +21,7 @@ And because many of these are cultural symbols, the collection carries what they
 | Page | What's in it |
 |---|---|
 | [Home](Home) | You are here |
-| [Who We Need](Who-We-Need) | Contributor roles and how to get involved |
+| [Contributing to GHIcons — How You Can Help](https://github.com/ProfessorBlackman/ghicons/wiki/Contributing-to-GHIcons-%E2%80%94-How-You-Can-Help) | Contributor roles and how to get involved |
 | [SVG Style Guide](SVG-Style-Guide) | How to draw and prepare icons |
 | [Cultural Guidelines](Cultural-Guidelines) | Researching, verifying and representing symbols accurately |
 | [Release Process](Release-Process) | How changes move from `dev` to npm |
@@ -87,7 +87,7 @@ The project is maintained by [Methuselah Nwodobeh](https://github.com/ProfessorB
 
 ## 🤝 New Here?
 
-1. Read [Who We Need](Who-We-Need) to find your role
+1. Read [Contributing to GHIcons — How You Can Help](https://github.com/ProfessorBlackman/ghicons/wiki/Contributing-to-GHIcons-%E2%80%94-How-You-Can-Help) to find your role
 2. Read the [Icon Specification](../blob/dev/docs/ICON-SPEC.md) if you plan to contribute artwork
 3. Read [CONTRIBUTING.md](../blob/dev/docs/CONTRIBUTING.md) for the workflow
 4. Browse [Good First Issues](../issues?q=label%3A%22good+first+issue%22) if you want to write code
