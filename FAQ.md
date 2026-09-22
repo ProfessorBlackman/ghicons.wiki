@@ -174,7 +174,7 @@ A few things to check:
 
 **I want to contribute but I'm not a developer. Can I still help?**
 
-Yes — there are several non-code roles. See [Who We Need](Who-We-Need) for a full breakdown. Cultural researchers, SVG designers, quality reviewers, and community advocates are all valuable contributors.
+Yes — there are several non-code roles. See [Contributing to GHIcons — How You Can Help](https://github.com/ProfessorBlackman/ghicons/wiki/Contributing-to-GHIcons-%E2%80%94-How-You-Can-Help) for a full breakdown. Cultural researchers, SVG designers, quality reviewers, and community advocates are all valuable contributors.
 
 The most useful one right now is reviewing what the collection already says. Every icon carries a meaning and its sources, none of it has been checked by people who know these symbols first-hand, and a correction with a better source is worth more than a new icon.
 
