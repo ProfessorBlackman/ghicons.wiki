@@ -1,5 +1,3 @@
-# GHIcons Roadmap
-
 Where GHIcons is heading, in what order, and why.
 
 GHIcons began as a React icon library. It is becoming a framework-independent icon system for Ghanaian symbols of every kind — cultural, national, commercial and civic.
